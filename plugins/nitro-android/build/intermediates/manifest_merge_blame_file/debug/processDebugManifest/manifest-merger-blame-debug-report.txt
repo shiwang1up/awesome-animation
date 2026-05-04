@@ -1,0 +1,19 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.margelo.nitro.demos" >
+4
+5    <uses-sdk android:minSdkVersion="27" />
+6
+7    <application>
+7-->D:\shiwang1up\awesome-animation\android\demosnitro\src\main\AndroidManifest.xml:3:5-8:19
+8        <provider
+8-->D:\shiwang1up\awesome-animation\android\demosnitro\src\main\AndroidManifest.xml:4:9-7:40
+9            android:name="com.margelo.nitro.demos.DemosNitroInitProvider"
+9-->D:\shiwang1up\awesome-animation\android\demosnitro\src\main\AndroidManifest.xml:5:13-74
+10            android:authorities="${applicationId}.demosnitroinitprovider"
+10-->D:\shiwang1up\awesome-animation\android\demosnitro\src\main\AndroidManifest.xml:6:13-74
+11            android:exported="false" />
+11-->D:\shiwang1up\awesome-animation\android\demosnitro\src\main\AndroidManifest.xml:7:13-37
+12    </application>
+13
+14</manifest>
